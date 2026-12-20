@@ -25,9 +25,7 @@ A modern, secure, and premium E-voting system designed for **Anatolia School**. 
 
 ---
 
-### 3. Voter Access Management
-![Voter Access](https://github.com/user-attachments/assets/fc491a98-3898-4271-80db-cd2f7be73f41)
-*Manage student access and track who has already voted.*
+
 
 ---
 
