@@ -20,7 +20,7 @@ A modern, secure, and premium E-voting system designed for **Anatolia School**. 
 ---
 
 ### 2. Candidate Management
-![Candidate Management](https://github.com/user-attachments/assets/dfa28caa-0cad-4fe7-8637-9b485904dc3b)
+
 *Add and edit student candidates for the election.*
 
 ---
