@@ -33,12 +33,7 @@ A modern, secure, and premium E-voting system designed for **Anatolia School**. 
 ![Election Results](https://github.com/user-attachments/assets/cf3408dc-2890-404e-8834-0197e77d9e03)
 *Detailed breakdown of votes by grade level and official winner declaration.*
 
----
 
-### 5. Final Results Public View
-![Public Results](https://github.com/user-attachments/assets/bfdfb840-e97f-4e00-a7f5-4391de473f07)
-
-*The final announcement screen for the student body.*
 
 ## 🛠️ Tech Stack
 
